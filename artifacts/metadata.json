@@ -1,0 +1,39 @@
+{
+  "random_seed": 42,
+  "train_split": "80/20 stratified on Cleveland cohort",
+  "train_cohort": "Cleveland",
+  "n_train": 242,
+  "n_test": 61,
+  "models": [
+    "Logistic Regression (StandardScaler + calibrated isotonic, cv=5)",
+    "XGBoost n_estimators=300 max_depth=4 lr=0.05 (calibrated isotonic, cv=5)"
+  ],
+  "missing_value_strategy": "Median imputation (fit on train set only)",
+  "calibration_method": "Isotonic regression, CalibratedClassifierCV cv=5",
+  "rerun_command": "python train.py",
+  "library_versions": {
+    "sklearn": "1.7.2",
+    "xgboost": "3.2.0",
+    "shap": "0.50.0",
+    "pandas": "2.3.3",
+    "numpy": "1.26.4"
+  },
+  "model_files": {
+    "xgboost_calibrated": "models/xgb_model.joblib",
+    "logistic_regression_calibrated": "models/lr_model.joblib",
+    "imputer": "models/imputer.joblib",
+    "xgboost_raw_for_shap": "models/xgb_raw.joblib"
+  },
+  "artifact_files": {
+    "metrics": "artifacts/metrics.json",
+    "roc_data": "artifacts/roc_data.json",
+    "shap_importance": "artifacts/shap_importance.json",
+    "cost_curve": "artifacts/cost_curve.json",
+    "plots": [
+      "artifacts/shap_global.png",
+      "artifacts/roc_curves.png",
+      "artifacts/calibration.png",
+      "artifacts/cost_curve.png"
+    ]
+  }
+}

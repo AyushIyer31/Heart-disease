@@ -1,0 +1,1453 @@
+{
+  "all_features": [
+    {
+      "budget": 0,
+      "cost": 0.0,
+      "auc": 0.5,
+      "features": []
+    },
+    {
+      "budget": 10,
+      "cost": 9.2,
+      "auc": 0.8409,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "fbs"
+      ]
+    },
+    {
+      "budget": 20,
+      "cost": 14.37,
+      "auc": 0.829,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs"
+      ]
+    },
+    {
+      "budget": 30,
+      "cost": 29.87,
+      "auc": 0.8225,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg"
+      ]
+    },
+    {
+      "budget": 40,
+      "cost": 29.87,
+      "auc": 0.8225,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg"
+      ]
+    },
+    {
+      "budget": 50,
+      "cost": 29.87,
+      "auc": 0.8225,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg"
+      ]
+    },
+    {
+      "budget": 60,
+      "cost": 29.87,
+      "auc": 0.8225,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg"
+      ]
+    },
+    {
+      "budget": 70,
+      "cost": 29.87,
+      "auc": 0.8225,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg"
+      ]
+    },
+    {
+      "budget": 80,
+      "cost": 29.87,
+      "auc": 0.8225,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg"
+      ]
+    },
+    {
+      "budget": 90,
+      "cost": 29.87,
+      "auc": 0.8225,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg"
+      ]
+    },
+    {
+      "budget": 100,
+      "cost": 29.87,
+      "auc": 0.8225,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg"
+      ]
+    },
+    {
+      "budget": 110,
+      "cost": 29.87,
+      "auc": 0.8225,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg"
+      ]
+    },
+    {
+      "budget": 120,
+      "cost": 118.27,
+      "auc": 0.8626,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 130,
+      "cost": 118.27,
+      "auc": 0.8626,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 140,
+      "cost": 133.77,
+      "auc": 0.8571,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 150,
+      "cost": 133.77,
+      "auc": 0.8571,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 160,
+      "cost": 133.77,
+      "auc": 0.8571,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 170,
+      "cost": 133.77,
+      "auc": 0.8571,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 180,
+      "cost": 133.77,
+      "auc": 0.8571,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 190,
+      "cost": 133.77,
+      "auc": 0.8571,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 200,
+      "cost": 133.77,
+      "auc": 0.8571,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 210,
+      "cost": 133.77,
+      "auc": 0.8571,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 220,
+      "cost": 219.17,
+      "auc": 0.921,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 230,
+      "cost": 219.17,
+      "auc": 0.921,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 240,
+      "cost": 234.67,
+      "auc": 0.9275,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 250,
+      "cost": 234.67,
+      "auc": 0.9275,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 260,
+      "cost": 234.67,
+      "auc": 0.9275,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 270,
+      "cost": 234.67,
+      "auc": 0.9275,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 280,
+      "cost": 234.67,
+      "auc": 0.9275,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 290,
+      "cost": 234.67,
+      "auc": 0.9275,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 300,
+      "cost": 234.67,
+      "auc": 0.9275,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 310,
+      "cost": 234.67,
+      "auc": 0.9275,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 320,
+      "cost": 234.67,
+      "auc": 0.9275,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "thalach"
+      ]
+    },
+    {
+      "budget": 330,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 340,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 350,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 360,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 370,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 380,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 390,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 400,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 410,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 420,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 430,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 440,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 450,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 460,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 470,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 480,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 490,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 500,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    },
+    {
+      "budget": 510,
+      "cost": 323.97,
+      "auc": 0.9297,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps",
+        "chol",
+        "fbs",
+        "thal",
+        "ca",
+        "restecg",
+        "oldpeak",
+        "slope",
+        "thalach",
+        "exang"
+      ]
+    }
+  ],
+  "immediate_only": [
+    {
+      "budget": 0,
+      "cost": 0.0,
+      "auc": 0.5,
+      "features": []
+    },
+    {
+      "budget": 10,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 20,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 30,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 40,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 50,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 60,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 70,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 80,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 90,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 100,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 110,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 120,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 130,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 140,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 150,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 160,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 170,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 180,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 190,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 200,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 210,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 220,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 230,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 240,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 250,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 260,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 270,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 280,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 290,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 300,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 310,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 320,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 330,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 340,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 350,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 360,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 370,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 380,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 390,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 400,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 410,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 420,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 430,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 440,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 450,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 460,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 470,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 480,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 490,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 500,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    },
+    {
+      "budget": 510,
+      "cost": 4.0,
+      "auc": 0.8366,
+      "features": [
+        "cp",
+        "sex",
+        "age",
+        "trestbps"
+      ]
+    }
+  ]
+}

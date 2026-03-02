@@ -1,0 +1,82 @@
+{
+  "Cleveland": {
+    "xgboost": {
+      "auc": 0.9442640692640693,
+      "f1": 0.8813559322033898,
+      "sensitivity": 0.9285714285714286,
+      "specificity": 0.8484848484848485,
+      "accuracy": 0.8852459016393442,
+      "n_samples": 61,
+      "n_positive": 28
+    },
+    "logistic_regression": {
+      "auc": 0.9507575757575757,
+      "f1": 0.8666666666666667,
+      "sensitivity": 0.9285714285714286,
+      "specificity": 0.8181818181818182,
+      "accuracy": 0.8688524590163934,
+      "n_samples": 61,
+      "n_positive": 28
+    }
+  },
+  "Hungarian": {
+    "xgboost": {
+      "auc": 0.8583902047370534,
+      "f1": 0.6956521739130435,
+      "sensitivity": 0.6037735849056604,
+      "specificity": 0.925531914893617,
+      "accuracy": 0.8095238095238095,
+      "n_samples": 294,
+      "n_positive": 106
+    },
+    "logistic_regression": {
+      "auc": 0.8719640706543557,
+      "f1": 0.6994535519125683,
+      "sensitivity": 0.6037735849056604,
+      "specificity": 0.9308510638297872,
+      "accuracy": 0.8129251700680272,
+      "n_samples": 294,
+      "n_positive": 106
+    }
+  },
+  "Switzerland": {
+    "xgboost": {
+      "auc": 0.7880434782608696,
+      "f1": 0.5032258064516129,
+      "sensitivity": 0.3391304347826087,
+      "specificity": 0.875,
+      "accuracy": 0.37398373983739835,
+      "n_samples": 123,
+      "n_positive": 115
+    },
+    "logistic_regression": {
+      "auc": 0.6934782608695652,
+      "f1": 0.5590062111801242,
+      "sensitivity": 0.391304347826087,
+      "specificity": 0.875,
+      "accuracy": 0.42276422764227645,
+      "n_samples": 123,
+      "n_positive": 115
+    }
+  },
+  "VA Long Beach": {
+    "xgboost": {
+      "auc": 0.7079878931438347,
+      "f1": 0.6497890295358649,
+      "sensitivity": 0.5167785234899329,
+      "specificity": 0.7843137254901961,
+      "accuracy": 0.585,
+      "n_samples": 200,
+      "n_positive": 149
+    },
+    "logistic_regression": {
+      "auc": 0.6700881694959864,
+      "f1": 0.6320346320346321,
+      "sensitivity": 0.4899328859060403,
+      "specificity": 0.8235294117647058,
+      "accuracy": 0.575,
+      "n_samples": 200,
+      "n_positive": 149
+    }
+  }
+}

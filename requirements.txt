@@ -1,0 +1,22 @@
+# CVD Risk Intelligence — Python dependencies
+# Install with: pip install -r requirements.txt
+#
+# macOS note: XGBoost requires libomp.
+#   Install with: brew install libomp
+#
+# shap 0.50+ requires numba. If numba build fails (no llvmlite):
+#   pip install numba --only-binary :all:
+#
+# Tested on Python 3.11, macOS x86_64 with the versions below.
+
+streamlit>=1.32.0
+pandas>=2.0.0
+numpy>=1.24.0,<2.0.0       # shap 0.50 works with numpy 1.x too
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+shap>=0.44.0
+matplotlib>=3.7.0
+plotly>=5.18.0
+joblib>=1.3.0
+scipy>=1.11.0
+numba>=0.54                  # required by shap >= 0.46
